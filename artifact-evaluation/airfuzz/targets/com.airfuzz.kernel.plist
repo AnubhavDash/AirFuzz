@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ============================================================================
+  Paper:   Protocol Prying: Systematic Vulnerability Research in the Apple
+           AirDrop and Android Quick Share Proximity Transfer Protocols
+  Venue:   WOOT'26 (20th USENIX WOOT Conference on Offensive Technologies)
+  Authors: Arash Ale Ebrahim, Nils Ole Tippenhauer
+  ============================================================================ -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  macOS LaunchDaemon for crash-resilient kernel fuzzer auto-restart.
+
+  This plist makes the fuzzer auto-start after every reboot (including
+  reboots caused by kernel panics). Combined with the write-ahead log,
+  the fuzzer will automatically:
+    1. Detect the crash-causing input from the previous session
+    2. Save the input and kernel panic report
+    3. Skip the crash-causing category temporarily
+    4. Resume fuzzing from the last checkpoint
+
+  Install:
+    sudo cp com.airfuzz.kernel.plist /Library/LaunchDaemons/
+    sudo launchctl load /Library/LaunchDaemons/com.airfuzz.kernel.plist
+
+  Uninstall:
+    sudo launchctl unload /Library/LaunchDaemons/com.airfuzz.kernel.plist
+    sudo rm /Library/LaunchDaemons/com.airfuzz.kernel.plist
+
+  Check status:
+    sudo launchctl list com.airfuzz.kernel
+
+  View logs:
+    tail -f /var/log/airfuzz_kernel.log
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.airfuzz.kernel</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>-u</string>
+        <string>/Users/arash/Documents/airdrop-reverse/airfuzz/targets/kernel_harness.py</string>
+        <string>--output</string>
+        <string>/Users/arash/Documents/airdrop-reverse/kernel_fuzz_resilient</string>
+        <string>--duration</string>
+        <string>7200</string>
+        <string>--timeout</string>
+        <string>120</string>
+        <string>--resume</string>
+    </array>
+
+    <!-- Run as root (required for raw sockets, BPF, NDRV) -->
+    <key>UserName</key>
+    <string>root</string>
+
+    <!-- Start on load (boot) -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Auto-restart if the process exits (crash recovery) -->
+    <key>KeepAlive</key>
+    <dict>
+        <!-- Only restart on non-zero exit (crash) -->
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+
+    <!-- Wait 15 seconds before restarting (let system stabilize) -->
+    <key>ThrottleInterval</key>
+    <integer>15</integer>
+
+    <!-- Logging -->
+    <key>StandardOutPath</key>
+    <string>/var/log/airfuzz_kernel.log</string>
+    <key>StandardErrorPath</key>
+    <string>/var/log/airfuzz_kernel_err.log</string>
+
+    <!-- Working directory -->
+    <key>WorkingDirectory</key>
+    <string>/Users/arash/Documents/airdrop-reverse</string>
+
+    <!-- Environment -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PYTHONPATH</key>
+        <string>/Users/arash/Documents/airdrop-reverse</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <!-- Resource limits -->
+    <key>SoftResourceLimits</key>
+    <dict>
+        <key>NumberOfFiles</key>
+        <integer>4096</integer>
+    </dict>
+    <key>HardResourceLimits</key>
+    <dict>
+        <key>NumberOfFiles</key>
+        <integer>8192</integer>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,207 @@
+{"app_name":"sharingd","timestamp":"2026-02-18 16:24:32.00 +0100","app_version":"2060.80.31.1.2","slice_uuid":"a56e1a3a-af98-390d-84e3-3499242f435e","build_version":"2060.80.31.1.2","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"macOS 15.7.3 (24G419)","roots_installed":0,"incident_id":"7FE07047-B7C8-4E0B-80EE-DACAC66CD996","name":"sharingd"}
+{
+  "uptime" : 46000,
+  "procRole" : "Default",
+  "version" : 2,
+  "userID" : 501,
+  "deployVersion" : 210,
+  "modelCode" : "MacBookPro15,1",
+  "coalitionID" : 3503,
+  "osVersion" : {
+    "train" : "macOS 15.7.3",
+    "build" : "24G419",
+    "releaseType" : "User"
+  },
+  "captureTime" : "2026-02-18 16:24:32.2697 +0100",
+  "codeSigningMonitor" : 0,
+  "incident" : "7FE07047-B7C8-4E0B-80EE-DACAC66CD996",
+  "pid" : 18778,
+  "cpuType" : "X86-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-02-18 16:06:23.0837 +0100",
+  "procStartAbsTime" : 45103272174478,
+  "procExitAbsTime" : 46192489694879,
+  "procName" : "sharingd",
+  "procPath" : "\/usr\/libexec\/sharingd",
+  "bundleInfo" : {"CFBundleVersion":"2060.80.31.1.2","CFBundleShortVersionString":"2060.80.31.1.2"},
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.apple.sharingd",
+  "crashReporterKey" : "3B58DBEA-92D1-5F48-D7A5-F002D6365C37",
+  "lowPowerMode" : 1,
+  "appleIntelligenceStatus" : {"reasons":["selectedLanguageDoesNotMatchSelectedSiriLanguage","deviceNotCapable"],"state":"unavailable"},
+  "consecutiveCrashCount" : 2,
+  "throttleTimeout" : 10,
+  "codeSigningID" : "com.apple.sharingd",
+  "codeSigningTeamID" : "",
+  "codeSigningFlags" : 570509825,
+  "codeSigningValidationCategory" : 1,
+  "codeSigningTrustLevel" : 4294967295,
+  "codeSigningAuxiliaryInfo" : 507785256033058832,
+  "bootSessionUUID" : "526F6B57-2788-461D-8C56-3587F1CBF6C6",
+  "wakeTime" : 3926,
+  "bridgeVersion" : {"build":"23P2048","train":"10.2"},
+  "sleepWakeUUID" : "667B959B-9755-4FC8-8AA4-81D03F5C78D4",
+  "sip" : "disabled",
+  "exception" : {"codes":"0x0000000000000001, 0x0000000000000000","rawCodes":[1,0],"type":"EXC_BAD_INSTRUCTION","signal":"SIGILL"},
+  "termination" : {"flags":0,"code":4,"namespace":"SIGNAL","indicator":"Illegal instruction: 4","byProc":"exc handler","byPid":18778},
+  "extMods" : {"caller":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"system":{"thread_create":34,"thread_set_state":0,"task_for_pid":136},"targeted":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"warnings":0},
+  "faultingThread" : 2,
+  "threads" : [{"id":2341188,"threadState":{"r13":{"value":21592279046},"rax":{"value":268451845},"rflags":{"value":518},"cpu":{"value":0},"r14":{"value":72597832204288},"rsi":{"value":21592279046},"r8":{"value":0},"cr2":{"value":0},"rdx":{"value":8589934592},"r10":{"value":72597832204288},"r9":{"value":72597832204288},"r15":{"value":2},"rbx":{"value":140701865301024},"trap":{"value":133},"err":{"value":16777263},"r11":{"value":518},"rip":{"value":140703373224778},"rbp":{"value":140701865300864},"rsp":{"value":140701865300760},"r12":{"value":72597832204288},"rcx":{"value":140701865300760},"flavor":"x86_THREAD_STATE","rdi":{"value":140701865301024}},"queue":"com.apple.main-thread","frames":[{"imageOffset":2890,"symbol":"mach_msg2_trap","symbolLocation":10,"imageIndex":5},{"imageOffset":63236,"symbol":"mach_msg2_internal","symbolLocation":83,"imageIndex":5},{"imageOffset":31683,"symbol":"mach_msg_overwrite","symbolLocation":574,"imageIndex":5},{"imageOffset":3643,"symbol":"mach_msg","symbolLocation":19,"imageIndex":5},{"imageOffset":506754,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":145,"imageIndex":6},{"imageOffset":501199,"symbol":"__CFRunLoopRun","symbolLocation":1430,"imageIndex":6},{"imageOffset":498178,"symbol":"CFRunLoopRunSpecific","symbolLocation":536,"imageIndex":6},{"imageOffset":372723,"symbol":"-[NSRunLoop(NSRunLoop) runMode:beforeDate:]","symbolLocation":216,"imageIndex":7},{"imageOffset":898599,"symbol":"-[NSRunLoop(NSRunLoop) run]","symbolLocation":76,"imageIndex":7},{"imageOffset":1627374,"imageIndex":0},{"imageOffset":25904,"symbol":"start","symbolLocation":3056,"imageIndex":8}]},{"id":2578576,"frames":[{"imageOffset":6196,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":10}],"threadState":{"r13":{"value":0},"rax":{"value":33554800},"rflags":{"value":512},"cpu":{"value":0},"r14":{"value":1},"rsi":{"value":91431},"r8":{"value":409604},"cr2":{"value":0},"rdx":{"value":123145489227776},"r10":{"value":0},"r9":{"value":18446744073709551615},"r15":{"value":123145489750904},"rbx":{"value":123145489752064},"trap":{"value":133},"err":{"value":33554800},"r11":{"value":582},"rip":{"value":140703373477940},"rbp":{"value":0},"rsp":{"value":123145489752064},"r12":{"value":5193732},"rcx":{"value":0},"flavor":"x86_THREAD_STATE","rdi":{"value":123145489752064}}},{"triggered":true,"id":2578697,"instructionState":{"instructionStream":{"bytes":[236,8,72,141,5,31,145,70,0,72,141,61,28,140,70,0,72,141,13,209,142,70,0,190,11,0,0,0,65,184,57,0,0,0,186,2,0,0,0,65,185,2,0,0,0,106,1,104,148,0,0,0,106,2,106,24,80,232,154,1,0,0,72,133,246,120,116,15,182,219,72,137,202,76,137,193,77,137,200,73,137,193,65,83,65,82,83,232,204,12,0,0,72,131,196,32,15,11,72,141,53,223,208,40,0,72,141,85,160,69,49,228,232,147,228,15,0,15,11,72,131,236,8,72,141,5,246,139,70,0,72,141,61,163,139,70,0,72,141,13,184,139,70,0,190,11,0,0,0,65,184,45,0,0,0,186,2,0,0,0,65,185,2,0,0,0,106,1,104,236,11,0,0,106,2,106,20,80,232,33,1,0,0,72,141,5,106,142,70,0,72,141],"offset":96}},"threadState":{"r13":{"value":123145489214640},"rax":{"value":8589934595},"rflags":{"value":66054},"cpu":{"value":6},"r14":{"value":16717361816799281152},"rsi":{"value":4492109312},"r8":{"value":96},"cr2":{"value":0},"rdx":{"value":3},"r10":{"value":140490908499968},"r9":{"value":18446744073709547520},"r15":{"value":792915065631609088},"rbx":{"value":2},"trap":{"value":6},"err":{"value":0},"r11":{"value":140490908368896},"rip":{"value":140703675123448,"matchesCrashFrame":1},"rbp":{"value":123145489213488},"rsp":{"value":123145489213376},"r12":{"value":0},"rcx":{"value":18446744065119617024},"flavor":"x86_THREAD_STATE","rdi":{"value":140490908819528}},"frames":[{"imageOffset":186104,"symbol":"_assertionFailure(_:_:file:line:flags:)","symbolLocation":264,"imageIndex":11},{"imageOffset":4807775,"imageIndex":0},{"imageOffset":2505904,"imageIndex":0},{"imageOffset":3819489,"imageIndex":0},{"imageOffset":3697905,"imageIndex":0},{"imageOffset":2058673,"imageIndex":0},{"imageOffset":2379713,"imageIndex":0},{"imageOffset":2132177,"imageIndex":0}]},{"id":2578698,"frames":[{"imageOffset":6196,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":10}],"threadState":{"r13":{"value":0},"rax":{"value":33554800},"rflags":{"value":512},"cpu":{"value":0},"r14":{"value":1},"rsi":{"value":46991},"r8":{"value":409604},"cr2":{"value":0},"rdx":{"value":123145489764352},"r10":{"value":0},"r9":{"value":18446744073709551615},"r15":{"value":123145490287480},"rbx":{"value":123145490288640},"trap":{"value":133},"err":{"value":33554800},"r11":{"value":582},"rip":{"value":140703373477940},"rbp":{"value":0},"rsp":{"value":123145490288640},"r12":{"value":7159812},"rcx":{"value":0},"flavor":"x86_THREAD_STATE","rdi":{"value":123145490288640}}}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 4483485696,
+    "size" : 7036928,
+    "uuid" : "a56e1a3a-af98-390d-84e3-3499242f435e",
+    "path" : "\/usr\/libexec\/sharingd",
+    "name" : "sharingd"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64h",
+    "base" : 4494274560,
+    "size" : 53248,
+    "uuid" : "72642d3c-0206-38ee-9349-c720aee663ee",
+    "path" : "\/usr\/lib\/libobjc-trampolines.dylib",
+    "name" : "libobjc-trampolines.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 4494594048,
+    "CFBundleShortVersionString" : "14.0",
+    "CFBundleIdentifier" : "com.apple.AddressBook.LocalSourceBundle",
+    "size" : 8192,
+    "uuid" : "5032c3c4-437c-3aa9-92ed-9607d7e2689e",
+    "path" : "\/System\/Library\/Address Book Plug-Ins\/LocalSource.sourcebundle\/Contents\/MacOS\/LocalSource",
+    "name" : "LocalSource",
+    "CFBundleVersion" : "2695.500.71"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 4494471168,
+    "CFBundleShortVersionString" : "14.0",
+    "CFBundleIdentifier" : "com.apple.DirectoryServicesSource",
+    "size" : 24576,
+    "uuid" : "da030740-96fc-3639-a632-e4b64baebe40",
+    "path" : "\/System\/Library\/Address Book Plug-Ins\/DirectoryServices.sourcebundle\/Contents\/MacOS\/DirectoryServices",
+    "name" : "DirectoryServices",
+    "CFBundleVersion" : "2695.500.71"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 4677070848,
+    "CFBundleShortVersionString" : "10.9",
+    "CFBundleIdentifier" : "com.apple.AddressBook.CardDAVPlugin",
+    "size" : 520192,
+    "uuid" : "72490785-962f-3b34-9c10-bb6cba7c79a2",
+    "path" : "\/System\/Library\/Address Book Plug-Ins\/CardDAVPlugin.sourcebundle\/Contents\/MacOS\/CardDAVPlugin",
+    "name" : "CardDAVPlugin",
+    "CFBundleVersion" : "1103.500.41"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703373221888,
+    "size" : 248688,
+    "uuid" : "df27eb28-275e-3046-a421-655ea736be57",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64h",
+    "base" : 140703373946880,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.CoreFoundation",
+    "size" : 4935651,
+    "uuid" : "ec3331d2-fd11-3a69-b1f8-b5afda0cb06d",
+    "path" : "\/System\/Library\/Frameworks\/CoreFoundation.framework\/Versions\/A\/CoreFoundation",
+    "name" : "CoreFoundation",
+    "CFBundleVersion" : "3603.1.403"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703392178176,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.Foundation",
+    "size" : 14622138,
+    "uuid" : "b0ee3ebd-7244-3d86-8026-59f9f945f83a",
+    "path" : "\/System\/Library\/Frameworks\/Foundation.framework\/Versions\/C\/Foundation",
+    "name" : "Foundation",
+    "CFBundleVersion" : "3603.1.403"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703369646080,
+    "size" : 632520,
+    "uuid" : "1a622d74-549f-3f53-bd70-412bd11345e8",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "size" : 0,
+    "source" : "A",
+    "base" : 0,
+    "uuid" : "00000000-0000-0000-0000-000000000000"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703373471744,
+    "size" : 49112,
+    "uuid" : "a031f066-4daa-3801-9155-88106d874835",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703674937344,
+    "size" : 5054456,
+    "uuid" : "223ef28f-d298-3b5d-b354-76719e8c8b13",
+    "path" : "\/usr\/lib\/swift\/libswiftCore.dylib",
+    "name" : "libswiftCore.dylib"
+  }
+],
+  "sharedCache" : {
+  "base" : 140703341170688,
+  "size" : 30064771072,
+  "uuid" : "cdd12d87-81fd-3c54-9808-1a5790480eac"
+},
+  "vmSummary" : "ReadOnly portion of Libraries: Total=1.1G resident=0K(0%) swapped_out_or_unallocated=1.1G(100%)\nWritable regions: Total=296.5M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=296.5M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nColorSync                          160K       23 \nCoreData                           132K        1 \nCoreData Object IDs               4100K        2 \nDispatch continuations           128.0M        1 \nFoundation                          16K        1 \nKernel Alloc Once                    8K        1 \nMALLOC                           153.8M       63 \nMALLOC guard page                   64K       16 \nSTACK GUARD                       56.0M        4 \nStack                             9752K        4 \nVM_ALLOCATE                         28K        4 \n__CTF                               824        1 \n__DATA                            28.8M      810 \n__DATA_CONST                      89.2M      827 \n__DATA_DIRTY                      1968K      296 \n__FONT_DATA                        2352        1 \n__INFO_FILTER                         8        1 \n__LINKEDIT                       162.2M        7 \n__OBJC_RO                         61.3M        1 \n__OBJC_RW                         2396K        2 \n__TEXT                           955.3M      844 \n__TPRO_CONST                         16        2 \nlibnetwork                         640K       16 \nmapped file                       47.4M       26 \nshared memory                      796K       18 \n===========                     =======  ======= \nTOTAL                              1.7G     2973 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+
+  }
+},
+  "logWritingSignature" : "fa4018c66aa3736cf53f4d452889eb58478e85c4",
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "64c025b28b7f0e739e4fbe58",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_CLASSIC_DEPRECATION" : "657ba0a39ec5da283662e9d2"
+      },
+      "deploymentId" : 240000041
+    },
+    {
+      "rolloutId" : "5fb4245a1bbfe8005e33a1e1",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 240000021
+    }
+  ],
+  "experiments" : [
+
+  ]
+}
+}

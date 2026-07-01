@@ -1,0 +1,268 @@
+{"app_name":"swift-frontend","timestamp":"2026-03-05 07:04:49.00 +0100","app_version":"","slice_uuid":"3f96ecc9-7bba-3aff-9eda-37b0fb18a8b5","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"macOS 26.3 (25D125)","roots_installed":0,"incident_id":"BC5FB159-FCFE-4E3A-BEEB-E563F22C71CE","name":"swift-frontend"}
+{
+  "uptime" : 230000,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 501,
+  "deployVersion" : 210,
+  "modelCode" : "Mac16,8",
+  "coalitionID" : 936,
+  "osVersion" : {
+    "train" : "macOS 26.3",
+    "build" : "25D125",
+    "releaseType" : "User"
+  },
+  "captureTime" : "2026-03-05 07:04:46.6914 +0100",
+  "codeSigningMonitor" : 2,
+  "incident" : "BC5FB159-FCFE-4E3A-BEEB-E563F22C71CE",
+  "pid" : 59089,
+  "translated" : false,
+  "cpuType" : "ARM-64",
+  "procLaunch" : "2026-03-05 07:04:46.4222 +0100",
+  "procStartAbsTime" : 5645762331408,
+  "procExitAbsTime" : 5645768783551,
+  "procName" : "swift-frontend",
+  "procPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/bin\/swift-frontend",
+  "parentProc" : "zsh",
+  "parentPid" : 9681,
+  "coalitionName" : "com.microsoft.VSCode",
+  "crashReporterKey" : "0C984E61-9DB1-4DAB-AD82-BCF99F512AD9",
+  "appleIntelligenceStatus" : {"state":"available"},
+  "developerMode" : 1,
+  "responsiblePid" : 1160,
+  "responsibleProc" : "Electron",
+  "codeSigningID" : "com.apple.swift-frontend",
+  "codeSigningTeamID" : "",
+  "codeSigningFlags" : 570441729,
+  "codeSigningValidationCategory" : 1,
+  "codeSigningTrustLevel" : 4294967295,
+  "codeSigningAuxiliaryInfo" : 0,
+  "instructionByteStream" : {"beforePC":"a8ElkWuBANFrAUGyzAKA0gwA+vIfAArrAAGMmiEBi5rAA1\/WfyMD1Q==","atPC":"9le9qfRPAan9ewKp\/YMAkZMCQPl1CkD5qCpAkr8CAPEAGUD6IQcAVA=="},
+  "bootSessionUUID" : "75053D1B-3F26-48DB-8DDD-8AE09AC31D5C",
+  "wakeTime" : 2302,
+  "sleepWakeUUID" : "984036CA-CCCF-4FAD-A62F-1F2DD596D752",
+  "sip" : "disabled",
+  "vmRegionInfo" : "0x16f51fe20 is in 0x16f51c000-0x16f520000;  bytes after start: 15904  bytes before end: 479\n      REGION TYPE                    START - END         [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      Stack                       16f494000-16f51c000    [  544K] rw-\/rwx SM=PRV  thread 2\n--->  STACK GUARD                 16f51c000-16f520000    [   16K] ---\/rwx SM=NUL  stack guard for thread 3\n      Stack                       16f520000-16f5a8000    [  544K] rw-\/rwx SM=PRV  thread 3",
+  "exception" : {"codes":"0x0000000000000002, 0x000000016f51fe20","message":"Thread stack size exceeded due to excessive recursion","rawCodes":[2,6162611744],"type":"EXC_BAD_ACCESS","signal":"SIGBUS","subtype":"KERN_PROTECTION_FAILURE at 0x000000016f51fe20"},
+  "vmregioninfo" : "0x16f51fe20 is in 0x16f51c000-0x16f520000;  bytes after start: 15904  bytes before end: 479\n      REGION TYPE                    START - END         [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      Stack                       16f494000-16f51c000    [  544K] rw-\/rwx SM=PRV  thread 2\n--->  STACK GUARD                 16f51c000-16f520000    [   16K] ---\/rwx SM=NUL  stack guard for thread 3\n      Stack                       16f520000-16f5a8000    [  544K] rw-\/rwx SM=PRV  thread 3",
+  "extMods" : {"caller":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"system":{"thread_create":0,"thread_set_state":0,"task_for_pid":6},"targeted":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"warnings":0},
+  "faultingThread" : 3,
+  "threads" : [{"id":3340298,"threadState":{"x":[{"value":14},{"value":4294949042388992014},{"value":999995750},{"value":68719460488},{"value":14680198217728},{"value":7726646165504},{"value":48},{"value":0},{"value":999995750},{"value":3},{"value":13835058055282163714},{"value":240000000},{"value":8616864624,"symbolLocation":0,"symbol":"vm_page_size"},{"value":15585},{"value":390},{"value":2},{"value":18446744073709551578},{"value":8639618928},{"value":0},{"value":5646127484190},{"value":4491915328},{"value":1000000000},{"value":8673109176,"symbolLocation":0,"symbol":"type metadata for DispatchTime"},{"value":8664169560,"symbolLocation":0,"symbol":"type metadata for Any"},{"value":7234880232,"symbolLocation":0,"symbol":"__swift_noop_void_return"},{"value":4633939968},{"value":33505130048},{"value":33505130080},{"value":4633939968}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6800669836},"cpsr":{"value":2147483648},"fp":{"value":6161416560},"sp":{"value":6161416528},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6802000840},"far":{"value":0}},"queue":"com.apple.main-thread","frames":[{"imageOffset":3016,"symbol":"semaphore_timedwait_trap","symbolLocation":8,"imageIndex":13},{"imageOffset":224396,"symbol":"_dispatch_sema4_timedwait","symbolLocation":64,"imageIndex":14},{"imageOffset":16136,"symbol":"_dispatch_semaphore_wait_slow","symbolLocation":76,"imageIndex":14},{"imageOffset":62952,"symbol":"OS_dispatch_semaphore.wait(wallTimeout:)","symbolLocation":24,"imageIndex":15},{"imageOffset":4633954292,"imageIndex":16},{"imageOffset":4543652,"symbol":"llvm::orc::runAsMain(int (*)(int, char**), llvm::ArrayRef<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::optional<llvm::StringRef>)","symbolLocation":908,"imageIndex":0},{"imageOffset":3586128,"symbol":"swift::SwiftJIT::runMain(llvm::ArrayRef<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>)","symbolLocation":628,"imageIndex":0},{"imageOffset":3640380,"symbol":"swift::RunImmediately(swift::CompilerInstance&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>> const&, swift::IRGenOptions const&, swift::SILOptions const&, std::__1::unique_ptr<swift::SILModule, std::__1::default_delete<swift::SILModule>>&&)","symbolLocation":1052,"imageIndex":0},{"imageOffset":3168320,"symbol":"processCommandLineAndRunImmediately(swift::CompilerInstance&, std::__1::unique_ptr<swift::SILModule, std::__1::default_delete<swift::SILModule>>&&, llvm::PointerUnion<swift::ModuleDecl*, swift::SourceFile*>, swift::FrontendObserver*, int&)","symbolLocation":504,"imageIndex":0},{"imageOffset":3149820,"symbol":"performCompileStepsPostSILGen(swift::CompilerInstance&, std::__1::unique_ptr<swift::SILModule, std::__1::default_delete<swift::SILModule>>, llvm::PointerUnion<swift::ModuleDecl*, swift::SourceFile*>, swift::PrimarySpecificPaths const&, int&, swift::FrontendObserver*)","symbolLocation":1980,"imageIndex":0},{"imageOffset":3147548,"symbol":"swift::performCompileStepsPostSema(swift::CompilerInstance&, int&, swift::FrontendObserver*)","symbolLocation":2688,"imageIndex":0},{"imageOffset":3161668,"symbol":"performCompile(swift::CompilerInstance&, int&, swift::FrontendObserver*)","symbolLocation":3796,"imageIndex":0},{"imageOffset":3153880,"symbol":"swift::performFrontend(llvm::ArrayRef<char const*>, char const*, void*, swift::FrontendObserver*)","symbolLocation":3716,"imageIndex":0},{"imageOffset":2646204,"symbol":"swift::mainEntry(int, char const**)","symbolLocation":5428,"imageIndex":0},{"imageOffset":36180,"symbol":"start","symbolLocation":7184,"imageIndex":17}]},{"id":3340300,"frames":[],"threadState":{"x":[{"value":6162001920},{"value":4099},{"value":6161465344},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":0},"fp":{"value":0},"sp":{"value":6162001920},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6802254740},"far":{"value":0}}},{"id":3340301,"frames":[],"threadState":{"x":[{"value":6162575360},{"value":8195},{"value":6162038784},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":0},"fp":{"value":0},"sp":{"value":6162575360},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6802254740},"far":{"value":0}}},{"recursionInfoArray":[{"hottestElided":5,"coldestElided":177,"depth":179,"keyFrame":{"imageOffset":7155832,"symbol":"XMLPlistScanner.scanDict()","symbolLocation":836,"imageIndex":18}}],"id":3340302,"originalLength":205,"triggered":true,"threadState":{"x":[{"value":6162614592},{"value":0},{"value":7},{"value":1},{"value":18446726483666796544},{"value":32},{"value":3981},{"value":18446726482597246976},{"value":52148164551},{"value":2},{"value":52148158464},{"value":6087},{"value":1952672100},{"value":100},{"value":43008},{"value":70866960394},{"value":8617931984,"symbolLocation":24,"symbol":"full type metadata for _ContiguousArrayStorage<Int>"},{"value":8664162328,"symbolLocation":0,"symbol":"value witness table for Builtin.Int64"},{"value":0},{"value":6163146536},{"value":6163146576},{"value":0},{"value":1068},{"value":0},{"value":1},{"value":6162611968},{"value":2},{"value":6087},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6835191172},"cpsr":{"value":536870912},"fp":{"value":6162614736},"sp":{"value":6162611792},"esr":{"value":2449473607,"description":"(Data Abort) byte write Translation fault"},"pc":{"value":6835174124,"matchesCrashFrame":1},"far":{"value":6162611744}},"frames":[{"imageOffset":7138028,"symbol":"XMLPlistScanner.PartialMapData.resizeIfNecessary(with:)","symbolLocation":4,"imageIndex":18},{"imageOffset":7155076,"symbol":"XMLPlistScanner.scanDict()","symbolLocation":80,"imageIndex":18},{"imageOffset":7155832,"symbol":"XMLPlistScanner.scanDict()","symbolLocation":836,"imageIndex":18},{"imageOffset":7155832,"symbol":"XMLPlistScanner.scanDict()","symbolLocation":836,"imageIndex":18},{"imageOffset":7155832,"symbol":"XMLPlistScanner.scanDict()","symbolLocation":836,"imageIndex":18},{"imageOffset":7155832,"symbol":"XMLPlistScanner.scanDict()","symbolLocation":836,"imageIndex":18},{"imageOffset":7155832,"symbol":"XMLPlistScanner.scanDict()","symbolLocation":836,"imageIndex":18},{"imageOffset":7155832,"symbol":"XMLPlistScanner.scanDict()","symbolLocation":836,"imageIndex":18},{"imageOffset":7140812,"symbol":"XMLPlistScanner.scanAnyValue(for:)","symbolLocation":884,"imageIndex":18},{"imageOffset":7146580,"symbol":"XMLPlistScanner.scanPlist()","symbolLocation":36,"imageIndex":18},{"imageOffset":7141876,"symbol":"XMLPlistScanner.scanXMLElement()","symbolLocation":512,"imageIndex":18},{"imageOffset":7117992,"symbol":"XMLPlistScanner.scanXMLPropertyList()","symbolLocation":552,"imageIndex":18},{"imageOffset":6604036,"symbol":"closure #2 in PropertyListDecoder._decode<A>(_:from:format:)","symbolLocation":108,"imageIndex":18},{"imageOffset":6616564,"symbol":"partial apply for closure #1 in PropertyListDecoder._decode<A>(_:from:format:)","symbolLocation":36,"imageIndex":18},{"imageOffset":6610064,"symbol":"partial apply for closure #2 in PropertyListDecoder._decode<A>(_:from:format:)","symbolLocation":36,"imageIndex":18},{"imageOffset":6619508,"symbol":"closure #1 in closure #1 in static PropertyListDecoder.detectFormatAndConvertEncoding<A>(for:binaryPlist:xml:openstep:)","symbolLocation":220,"imageIndex":18},{"imageOffset":6622296,"symbol":"partial apply for closure #1 in closure #1 in static PropertyListDecoder.detectFormatAndConvertEncoding<A>(for:binaryPlist:xml:openstep:)","symbolLocation":24,"imageIndex":18},{"imageOffset":6620464,"symbol":"specialized static PropertyListDecoder.withUTF8Representation<A>(of:sourceEncoding:_:)","symbolLocation":56,"imageIndex":18},{"imageOffset":6618716,"symbol":"closure #1 in static PropertyListDecoder.detectFormatAndConvertEncoding<A>(for:binaryPlist:xml:openstep:)","symbolLocation":568,"imageIndex":18},{"imageOffset":6622228,"symbol":"partial apply for closure #1 in static PropertyListDecoder.detectFormatAndConvertEncoding<A>(for:binaryPlist:xml:openstep:)","symbolLocation":48,"imageIndex":18},{"imageOffset":5330720,"symbol":"closure #1 in Data.withBufferView<A>(_:)","symbolLocation":40,"imageIndex":18},{"imageOffset":6622264,"symbol":"partial apply for closure #1 in Data.withBufferView<A>(_:)","symbolLocation":24,"imageIndex":18},{"imageOffset":4410032,"symbol":"__DataStorage.withUnsafeBytes<A>(in:apply:)","symbolLocation":88,"imageIndex":18},{"imageOffset":4434644,"symbol":"Data._Representation.withUnsafeBytes<A>(_:)","symbolLocation":244,"imageIndex":18},{"imageOffset":6597556,"symbol":"PropertyListDecoder.decode<A>(_:from:format:)","symbolLocation":272,"imageIndex":18},{"imageOffset":6597272,"symbol":"PropertyListDecoder.decode<A>(_:from:)","symbolLocation":72,"imageIndex":18},{"imageOffset":6621860,"symbol":"dispatch thunk of PropertyListDecoder.decode<A>(_:from:)","symbolLocation":48,"imageIndex":18},{"imageOffset":4633956612,"imageIndex":16},{"imageOffset":4633959436,"imageIndex":16},{"imageOffset":157600,"symbol":"__NSThread__start__","symbolLocation":732,"imageIndex":18},{"imageOffset":27656,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":19},{"imageOffset":7080,"symbol":"thread_start","symbolLocation":8,"imageIndex":19}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4305436672,
+    "size" : 129875968,
+    "uuid" : "3f96ecc9-7bba-3aff-9eda-37b0fb18a8b5",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/bin\/swift-frontend",
+    "name" : "swift-frontend"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4477222912,
+    "size" : 65536,
+    "uuid" : "0d5bba8b-4648-3687-8239-15f9de3bd9a1",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftIDEUtils.dylib",
+    "name" : "lib_CompilerSwiftIDEUtils.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4480024576,
+    "size" : 262144,
+    "uuid" : "9f0b3deb-e6a3-39ec-ac04-e27c24fdff1c",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftCompilerPluginMessageHandling.dylib",
+    "name" : "lib_CompilerSwiftCompilerPluginMessageHandling.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4476583936,
+    "size" : 147456,
+    "uuid" : "259abd31-b1c3-3ae4-9ff6-b24ffc117918",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftSyntaxMacroExpansion.dylib",
+    "name" : "lib_CompilerSwiftSyntaxMacroExpansion.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4477550592,
+    "size" : 32768,
+    "uuid" : "c5f7d602-399e-3442-aee4-9fff85b6200a",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftSyntaxMacros.dylib",
+    "name" : "lib_CompilerSwiftSyntaxMacros.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4480892928,
+    "size" : 147456,
+    "uuid" : "b3de64b0-d062-3302-9d22-7b689aecb836",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftIfConfig.dylib",
+    "name" : "lib_CompilerSwiftIfConfig.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4479188992,
+    "size" : 114688,
+    "uuid" : "c139a1f0-3d7e-3481-aeaa-7c60758b8078",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftOperators.dylib",
+    "name" : "lib_CompilerSwiftOperators.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4483579904,
+    "size" : 196608,
+    "uuid" : "56cc43f6-2197-348f-a5dc-d98fb0e8b4a8",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftSyntaxBuilder.dylib",
+    "name" : "lib_CompilerSwiftSyntaxBuilder.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4481548288,
+    "size" : 344064,
+    "uuid" : "b69c4dde-7d2c-39fb-a66b-af374a34c390",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftParserDiagnostics.dylib",
+    "name" : "lib_CompilerSwiftParserDiagnostics.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4489428992,
+    "size" : 1032192,
+    "uuid" : "9fb2eaff-32ef-342b-8011-644cc928a8f7",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftParser.dylib",
+    "name" : "lib_CompilerSwiftParser.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4479631360,
+    "size" : 65536,
+    "uuid" : "256ea970-3116-3d98-814f-fa36b91f906f",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftBasicFormat.dylib",
+    "name" : "lib_CompilerSwiftBasicFormat.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4478746624,
+    "size" : 81920,
+    "uuid" : "ddda651b-7e34-3662-842c-aef3d8876565",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftDiagnostics.dylib",
+    "name" : "lib_CompilerSwiftDiagnostics.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4516528128,
+    "size" : 3211264,
+    "uuid" : "b70c3f1e-6ec8-3256-a671-8ec703571fe8",
+    "path" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/host\/compiler\/lib_CompilerSwiftSyntax.dylib",
+    "name" : "lib_CompilerSwiftSyntax.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6801997824,
+    "size" : 246944,
+    "uuid" : "b809799c-0ec9-3ee1-b730-342bdbf14e03",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6800445440,
+    "size" : 290400,
+    "uuid" : "4c58ab31-f363-3e75-a8f8-302105812dbf",
+    "path" : "\/usr\/lib\/system\/libdispatch.dylib",
+    "name" : "libdispatch.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7234875392,
+    "size" : 94097,
+    "uuid" : "078361ec-4daa-33b3-b150-0a44c3e77cdd",
+    "path" : "\/usr\/lib\/swift\/libswiftDispatch.dylib",
+    "name" : "libswiftDispatch.dylib"
+  },
+  {
+    "size" : 0,
+    "source" : "A",
+    "base" : 0,
+    "uuid" : "00000000-0000-0000-0000-000000000000"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6798266368,
+    "size" : 653076,
+    "uuid" : "bc4db5f4-1c64-3706-8006-73b78c3e1f1a",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6828036096,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.Foundation",
+    "size" : 16399392,
+    "uuid" : "d17ba2e6-fab3-33ad-9f98-d4e65847ea65",
+    "path" : "\/System\/Library\/Frameworks\/Foundation.framework\/Versions\/C\/Foundation",
+    "name" : "Foundation",
+    "CFBundleVersion" : "4302"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6802247680,
+    "size" : 51916,
+    "uuid" : "0596a7b6-bce2-3f06-a2e8-3eaab5371ed8",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  }
+],
+  "sharedCache" : {
+  "base" : 6797180928,
+  "size" : 5818417152,
+  "uuid" : "25ae5a2a-fe2a-3998-8d4e-f3c5c6e6ceb6"
+},
+  "legacyInfo" : {
+  "threadTriggered" : {
+
+  }
+},
+  "logWritingSignature" : "46ca1107b855d6c0d627a0cfda2668eda4ce8e4a",
+  "bug_type" : "309",
+  "roots_installed" : 0,
+  "trmStatus" : 1,
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "60f8ddccefea4203d95cbeef",
+      "factorPackIds" : [
+
+      ],
+      "deploymentId" : 240000025
+    },
+    {
+      "rolloutId" : "6813dc6e1e50e5344eb573e9",
+      "factorPackIds" : [
+
+      ],
+      "deploymentId" : 240000015
+    }
+  ],
+  "experiments" : [
+
+  ]
+}
+}

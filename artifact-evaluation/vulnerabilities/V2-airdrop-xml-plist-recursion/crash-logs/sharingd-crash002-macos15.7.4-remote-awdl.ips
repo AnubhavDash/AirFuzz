@@ -1,0 +1,197 @@
+{"app_name":"sharingd","timestamp":"2026-03-05 07:12:31.00 +0100","app_version":"2060.80.31.1.2","slice_uuid":"a56e1a3a-af98-390d-84e3-3499242f435e","build_version":"2060.80.31.1.2","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"macOS 15.7.4 (24G517)","roots_installed":0,"incident_id":"31081E28-3404-467A-9E52-7A22293616EF","name":"sharingd"}
+{
+  "uptime" : 360,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 501,
+  "deployVersion" : 210,
+  "modelCode" : "MacBookPro15,1",
+  "coalitionID" : 572,
+  "osVersion" : {
+    "train" : "macOS 15.7.4",
+    "build" : "24G517",
+    "releaseType" : "User"
+  },
+  "captureTime" : "2026-03-05 07:12:08.1704 +0100",
+  "codeSigningMonitor" : 0,
+  "incident" : "31081E28-3404-467A-9E52-7A22293616EF",
+  "pid" : 553,
+  "cpuType" : "X86-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-03-05 07:07:25.5671 +0100",
+  "procStartAbsTime" : 81540147016,
+  "procExitAbsTime" : 364140306276,
+  "procName" : "sharingd",
+  "procPath" : "\/usr\/libexec\/sharingd",
+  "bundleInfo" : {"CFBundleVersion":"2060.80.31.1.2","CFBundleShortVersionString":"2060.80.31.1.2"},
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.apple.sharingd",
+  "crashReporterKey" : "3B58DBEA-92D1-5F48-D7A5-F002D6365C37",
+  "lowPowerMode" : 1,
+  "appleIntelligenceStatus" : {"state":"unavailable","reasons":["selectedLanguageDoesNotMatchSelectedSiriLanguage","deviceNotCapable"]},
+  "throttleTimeout" : 10,
+  "codeSigningID" : "com.apple.sharingd",
+  "codeSigningTeamID" : "",
+  "codeSigningFlags" : 570509825,
+  "codeSigningValidationCategory" : 1,
+  "codeSigningTrustLevel" : 4294967295,
+  "codeSigningAuxiliaryInfo" : 507785256033058832,
+  "bootSessionUUID" : "15962A52-D085-4B23-8746-91E2F01F4FDE",
+  "bridgeVersion" : {"build":"23P3120","train":"10.3"},
+  "sip" : "disabled",
+  "vmRegionInfo" : "0x7000025d3af0 is in 0x7000025d3000-0x7000025d4000;  bytes after start: 2800  bytes before end: 1295\n      REGION TYPE                    START - END         [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      Stack                    700002551000-7000025d3000 [  520K] rw-\/rwx SM=PRV  thread 2\n--->  STACK GUARD              7000025d3000-7000025d4000 [    4K] ---\/rwx SM=NUL  stack guard for thread 3\n      Stack                    7000025d4000-700002656000 [  520K] rw-\/rwx SM=PRV  thread 3",
+  "exception" : {"codes":"0x0000000000000002, 0x00007000025d3af0","rawCodes":[2,123145341975280],"type":"EXC_BAD_ACCESS","signal":"SIGBUS","subtype":"KERN_PROTECTION_FAILURE at 0x00007000025d3af0"},
+  "termination" : {"flags":0,"code":10,"namespace":"SIGNAL","indicator":"Bus error: 10","byProc":"exc handler","byPid":553},
+  "vmregioninfo" : "0x7000025d3af0 is in 0x7000025d3000-0x7000025d4000;  bytes after start: 2800  bytes before end: 1295\n      REGION TYPE                    START - END         [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      Stack                    700002551000-7000025d3000 [  520K] rw-\/rwx SM=PRV  thread 2\n--->  STACK GUARD              7000025d3000-7000025d4000 [    4K] ---\/rwx SM=NUL  stack guard for thread 3\n      Stack                    7000025d4000-700002656000 [  520K] rw-\/rwx SM=PRV  thread 3",
+  "extMods" : {"caller":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"system":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"targeted":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"warnings":0},
+  "faultingThread" : 3,
+  "threads" : [{"id":4293,"frames":[{"imageOffset":2890,"imageIndex":5},{"imageOffset":63164,"imageIndex":5},{"imageOffset":31683,"imageIndex":5},{"imageOffset":3643,"imageIndex":5},{"imageOffset":506754,"imageIndex":6},{"imageOffset":501199,"imageIndex":6},{"imageOffset":498178,"imageIndex":6},{"imageOffset":372723,"imageIndex":7},{"imageOffset":898599,"imageIndex":7},{"imageOffset":1627374,"imageIndex":0},{"imageOffset":25904,"imageIndex":8}],"threadState":{"r13":{"value":21592279046},"rax":{"value":268451845},"rflags":{"value":518},"cpu":{"value":0},"r14":{"value":90172838379520},"rsi":{"value":21592279046},"r8":{"value":0},"cr2":{"value":0},"rdx":{"value":8589934592},"r10":{"value":90172838379520},"r9":{"value":90172838379520},"r15":{"value":2},"rbx":{"value":140702032380960},"trap":{"value":133},"err":{"value":16777263},"r11":{"value":518},"rip":{"value":140703409855306},"rbp":{"value":140702032380800},"rsp":{"value":140702032380696},"r12":{"value":90172838379520},"rcx":{"value":140702032380696},"flavor":"x86_THREAD_STATE","rdi":{"value":140702032380960}}},{"id":7864,"name":"com.apple.CFSocket.private","threadState":{"r13":{"value":140383202983296},"rax":{"value":4},"rflags":{"value":583},"cpu":{"value":0},"r14":{"value":140383203001680},"rsi":{"value":140383203001680},"r8":{"value":0},"cr2":{"value":0},"rdx":{"value":140383202914592},"r10":{"value":0},"r9":{"value":0},"r15":{"value":0},"rbx":{"value":140704511177840},"trap":{"value":133},"err":{"value":33554525},"r11":{"value":582},"rip":{"value":140703409891838},"rbp":{"value":123145347329968},"rsp":{"value":123145347296216},"r12":{"value":140383202914592},"rcx":{"value":123145347296216},"flavor":"x86_THREAD_STATE","rdi":{"value":32}},"frames":[{"imageOffset":39422,"imageIndex":5},{"imageOffset":24069,"imageIndex":10},{"imageOffset":6231,"imageIndex":10}]},{"id":13903,"frames":[{"imageOffset":6196,"imageIndex":10}],"threadState":{"r13":{"value":0},"rax":{"value":33554800},"rflags":{"value":512},"cpu":{"value":0},"r14":{"value":1},"rsi":{"value":52927},"r8":{"value":409604},"cr2":{"value":0},"rdx":{"value":123145341440000},"r10":{"value":0},"r9":{"value":18446744073709551615},"r15":{"value":123145341963128},"rbx":{"value":123145341964288},"trap":{"value":133},"err":{"value":33554800},"r11":{"value":582},"rip":{"value":140703410108468},"rbp":{"value":0},"rsp":{"value":123145341964288},"r12":{"value":5193732},"rcx":{"value":0},"flavor":"x86_THREAD_STATE","rdi":{"value":123145341964288}}},{"triggered":true,"id":14528,"instructionState":{"instructionStream":{"bytes":[251,255,255,119,251,255,255,119,251,255,255,82,252,255,255,82,252,255,255,2,247,255,255,28,247,255,255,232,246,255,255,120,246,255,255,120,246,255,255,58,238,255,255,58,238,255,255,58,238,255,255,58,238,255,255,19,246,255,255,19,246,255,255,15,31,64,0,85,72,137,229,65,87,65,86,65,85,83,72,129,236,112,11,0,0,76,137,101,192,76,137,235,73,139,69,32,72,137,133,144,244,255,255,65,15,16,69,0,65,15,16,77,16,15,41,141,128,244,255,255,15,41,133,112,244,255,255,73,131,197,40,72,141,181,112,244,255,255,191,9,0,0,0,76,137,109,184,232,171,184,255,255,72,137,69,152,49,192,72,137,93,216,235,87,76,137,101,192,49,255,102,131,248,3,64,15,148,199,72,139,93,216,72,139,67,32,72,137,133,128,245,255],"offset":96}},"threadState":{"r13":{"value":123145342497504},"rax":{"value":140383229196743},"rflags":{"value":66050},"cpu":{"value":0},"r14":{"value":2},"rsi":{"value":2201},"r8":{"value":2050},"cr2":{"value":123145341975280},"rdx":{"value":0},"r10":{"value":140703436209944},"r9":{"value":140703436209396},"r15":{"value":2},"rbx":{"value":123145342497504},"trap":{"value":14,"description":"(no mapping for user data write)"},"err":{"value":6},"r11":{"value":6087},"rip":{"value":140703436218589,"matchesCrashFrame":1},"rbp":{"value":123145341978208},"rsp":{"value":123145341975248},"r12":{"value":0},"rcx":{"value":140703436226460},"flavor":"x86_THREAD_STATE","rdi":{"value":6087}},"frames":[{"imageOffset":7405789,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7406402,"imageIndex":7},{"imageOffset":7391134,"imageIndex":7},{"imageOffset":7397260,"imageIndex":7},{"imageOffset":7392569,"imageIndex":7},{"imageOffset":7372610,"imageIndex":7},{"imageOffset":7013979,"imageIndex":7},{"imageOffset":7017990,"imageIndex":7},{"imageOffset":7016656,"imageIndex":7},{"imageOffset":7020423,"imageIndex":7},{"imageOffset":7022649,"imageIndex":7},{"imageOffset":7021037,"imageIndex":7},{"imageOffset":7019865,"imageIndex":7},{"imageOffset":7022585,"imageIndex":7},{"imageOffset":5786614,"imageIndex":7},{"imageOffset":7022613,"imageIndex":7},{"imageOffset":5042782,"imageIndex":7},{"imageOffset":5069976,"imageIndex":7},{"imageOffset":7011708,"imageIndex":7},{"imageOffset":7011416,"imageIndex":7},{"imageOffset":7022031,"imageIndex":7},{"imageOffset":4801388,"imageIndex":0},{"imageOffset":4805693,"imageIndex":0},{"imageOffset":2505904,"imageIndex":0},{"imageOffset":3819489,"imageIndex":0},{"imageOffset":3697905,"imageIndex":0},{"imageOffset":2058673,"imageIndex":0},{"imageOffset":2379713,"imageIndex":0},{"imageOffset":2132177,"imageIndex":0}]},{"id":14529,"frames":[{"imageOffset":6196,"imageIndex":10}],"threadState":{"r13":{"value":0},"rax":{"value":33554800},"rflags":{"value":512},"cpu":{"value":0},"r14":{"value":0},"rsi":{"value":18475},"r8":{"value":409604},"cr2":{"value":0},"rdx":{"value":123145342513152},"r10":{"value":0},"r9":{"value":18446744073709551615},"r15":{"value":0},"rbx":{"value":123145343037440},"trap":{"value":133},"err":{"value":33554800},"r11":{"value":582},"rip":{"value":140703410108468},"rbp":{"value":0},"rsp":{"value":123145343037440},"r12":{"value":134217728},"rcx":{"value":0},"flavor":"x86_THREAD_STATE","rdi":{"value":123145343037440}}}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 4316405760,
+    "size" : 7036928,
+    "uuid" : "a56e1a3a-af98-390d-84e3-3499242f435e",
+    "path" : "\/usr\/libexec\/sharingd",
+    "name" : "sharingd"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64h",
+    "base" : 4327116800,
+    "size" : 53248,
+    "uuid" : "72642d3c-0206-38ee-9349-c720aee663ee",
+    "path" : "\/usr\/lib\/libobjc-trampolines.dylib",
+    "name" : "libobjc-trampolines.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 4327354368,
+    "CFBundleShortVersionString" : "14.0",
+    "CFBundleIdentifier" : "com.apple.AddressBook.LocalSourceBundle",
+    "size" : 8192,
+    "uuid" : "5032c3c4-437c-3aa9-92ed-9607d7e2689e",
+    "path" : "\/System\/Library\/Address Book Plug-Ins\/LocalSource.sourcebundle\/Contents\/MacOS\/LocalSource",
+    "name" : "LocalSource",
+    "CFBundleVersion" : "2695.500.71"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 4327231488,
+    "CFBundleShortVersionString" : "14.0",
+    "CFBundleIdentifier" : "com.apple.DirectoryServicesSource",
+    "size" : 24576,
+    "uuid" : "da030740-96fc-3639-a632-e4b64baebe40",
+    "path" : "\/System\/Library\/Address Book Plug-Ins\/DirectoryServices.sourcebundle\/Contents\/MacOS\/DirectoryServices",
+    "name" : "DirectoryServices",
+    "CFBundleVersion" : "2695.500.71"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 4509286400,
+    "CFBundleShortVersionString" : "10.9",
+    "CFBundleIdentifier" : "com.apple.AddressBook.CardDAVPlugin",
+    "size" : 520192,
+    "uuid" : "72490785-962f-3b34-9c10-bb6cba7c79a2",
+    "path" : "\/System\/Library\/Address Book Plug-Ins\/CardDAVPlugin.sourcebundle\/Contents\/MacOS\/CardDAVPlugin",
+    "name" : "CardDAVPlugin",
+    "CFBundleVersion" : "1103.500.41"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703409852416,
+    "size" : 248608,
+    "uuid" : "7add981a-fc43-3a4b-ba25-27358f8cef60",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64h",
+    "base" : 140703410577408,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.CoreFoundation",
+    "size" : 4935651,
+    "uuid" : "ac8fc69e-5f3b-316a-9c0a-38e17e0a3238",
+    "path" : "\/System\/Library\/Frameworks\/CoreFoundation.framework\/Versions\/A\/CoreFoundation",
+    "name" : "CoreFoundation",
+    "CFBundleVersion" : "3603.1.405"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703428812800,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.Foundation",
+    "size" : 14621754,
+    "uuid" : "36173b0b-33c4-32da-b48c-1ef9ea1b6d0c",
+    "path" : "\/System\/Library\/Frameworks\/Foundation.framework\/Versions\/C\/Foundation",
+    "name" : "Foundation",
+    "CFBundleVersion" : "3603.1.405"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703406276608,
+    "size" : 632520,
+    "uuid" : "427c0cf3-f417-3211-9109-9efa7a6b7b7a",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "size" : 0,
+    "source" : "A",
+    "base" : 0,
+    "uuid" : "00000000-0000-0000-0000-000000000000"
+  },
+  {
+    "source" : "P",
+    "arch" : "x86_64",
+    "base" : 140703410102272,
+    "size" : 49112,
+    "uuid" : "6dab85b5-cac6-3724-b54a-4a4bc952faac",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  }
+],
+  "sharedCache" : {
+  "base" : 140703377801216,
+  "size" : 30064771072,
+  "uuid" : "1683dc0d-f489-30b4-8c36-b366a8d8c3f4"
+},
+  "vmSummary" : "ReadOnly portion of Libraries: Total=1.1G resident=0K(0%) swapped_out_or_unallocated=1.1G(100%)\nWritable regions: Total=294.0M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=294.0M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nColorSync                          160K       23 \nCoreData                           132K        1 \nCoreData Object IDs               4100K        2 \nCoreServices                         4K        1 \nDispatch continuations           128.0M        1 \nFoundation                          16K        1 \nKernel Alloc Once                    8K        1 \nMALLOC                           150.8M       60 \nMALLOC guard page                   64K       16 \nSTACK GUARD                       56.0M        5 \nStack                             10.0M        5 \nVM_ALLOCATE                         28K        3 \n__CTF                               824        1 \n__DATA                            28.8M      808 \n__DATA_CONST                      89.2M      827 \n__DATA_DIRTY                      1965K      294 \n__FONT_DATA                        2352        1 \n__INFO_FILTER                         8        1 \n__LINKEDIT                       162.2M        7 \n__OBJC_RO                         61.3M        1 \n__OBJC_RW                         2396K        2 \n__TEXT                           955.3M      844 \n__TPRO_CONST                         16        2 \nlibnetwork                         640K       16 \nmapped file                       46.3M       24 \nshared memory                      796K       18 \n===========                     =======  ======= \nTOTAL                              1.7G     2966 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+
+  }
+},
+  "logWritingSignature" : "1c5a77260e95301f2d6ba346ce03afe2e58e0d4d",
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "64c025b28b7f0e739e4fbe58",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_CLASSIC_DEPRECATION" : "657ba0a39ec5da283662e9d2"
+      },
+      "deploymentId" : 240000041
+    },
+    {
+      "rolloutId" : "5fb4245a1bbfe8005e33a1e1",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 240000021
+    }
+  ],
+  "experiments" : [
+
+  ]
+}
+}
